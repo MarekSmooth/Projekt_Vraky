@@ -51,22 +51,33 @@
         <div class="max-w-screen-xl mx-auto px-2 md:px-8">
           <ul class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 max-w-5xl mx-auto text-left">
             <li class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-3 md:p-4 flex items-center gap-3">
-              <img src="/src/assets/images/icons/Odtah.webp" alt="" width="48" height="48" class="h-10 w-10 md:h-12 md:w-12 shrink-0" />
+              <img src="/src/assets/images/icons/svg/odtah.svg" alt="" width="48" height="48" class="h-12 w-12 md:h-14 md:w-14 shrink-0" />
               <span class="text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200">Odtah zdarma</span>
             </li>
             <li class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-3 md:p-4 flex items-center gap-3">
-              <img src="/src/assets/images/icons/Vyplata.webp" alt="" width="48" height="48" class="h-10 w-10 md:h-12 md:w-12 shrink-0" />
-              <span class="text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200">Výkup od 2&nbsp;500&nbsp;Kč</span>
+              <img src="/src/assets/images/icons/svg/vyplata.svg" alt="" width="48" height="48" class="h-12 w-12 md:h-14 md:w-14 shrink-0" />
+              <span class="text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200">Výkup od {{minPrice}}&nbsp;Kč</span>
             </li>
             <li class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-3 md:p-4 flex items-center gap-3">
-              <img src="/src/assets/images/icons/Komplet.webp" alt="" width="48" height="48" class="h-10 w-10 md:h-12 md:w-12 shrink-0" />
+              <img src="/src/assets/images/icons/svg/komplet.svg" alt="" width="48" height="48" class="h-12 w-12 md:h-14 md:w-14 shrink-0" />
               <span class="text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200">Zánik vozidla vyřídíme za vás</span>
             </li>
             <li class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-3 md:p-4 flex items-center gap-3">
-              <img src="/src/assets/images/icons/Certifikat.webp" alt="" width="48" height="48" class="h-10 w-10 md:h-12 md:w-12 shrink-0" />
+              <img src="/src/assets/images/icons/svg/protokol.svg" alt="" width="48" height="48" class="h-12 w-12 md:h-14 md:w-14 shrink-0" />
               <span class="text-sm md:text-base font-semibold text-gray-800 dark:text-gray-200">Protokol hned na místě</span>
             </li>
           </ul>
+        </div>
+      </section>
+
+      <!-- Služby -->
+      <section id="sluzby" class="relative py-8 md:py-12 px-4 md:px-6 scroll-mt-20">
+        <div class="max-w-screen-xl mx-auto px-2 md:px-8">
+          <h2 class="text-2xl md:text-4xl font-bold text-center mb-3 text-green-400">{{services.title}}</h2>
+          <p class="text-center text-white dark:text-gray-300 font-semibold drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] max-w-3xl mx-auto mb-6 md:mb-10">{{services.lead}}</p>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            {{services.cards}}
+          </div>
         </div>
       </section>
 
@@ -78,18 +89,7 @@
               <h2 class="text-xl md:text-3xl font-bold text-green-600 dark:text-green-400">{{intro.title}}</h2>
               {{intro.html}}
             </div>
-            <img src="/src/assets/images/icons/Okoli.webp" alt="{{intro.imageAlt}}" width="300" height="300" class="w-2/3 md:w-full max-w-xs mx-auto h-auto" loading="lazy" />
-          </div>
-        </div>
-      </section>
-
-      <!-- Služby -->
-      <section id="sluzby" class="relative py-8 md:py-12 px-4 md:px-6 scroll-mt-20">
-        <div class="max-w-screen-xl mx-auto px-2 md:px-8">
-          <h2 class="text-2xl md:text-4xl font-bold text-center mb-3 text-green-400">{{services.title}}</h2>
-          <p class="text-center text-white dark:text-gray-300 font-semibold drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] max-w-3xl mx-auto mb-6 md:mb-10">{{services.lead}}</p>
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-            {{services.cards}}
+            <img src="/src/assets/images/maps/okresy-{{id}}.svg" alt="{{intro.imageAlt}}" width="400" height="230" class="w-2/3 md:w-full max-w-xs mx-auto h-auto" loading="lazy" />
           </div>
         </div>
       </section>

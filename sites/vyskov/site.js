@@ -4,10 +4,11 @@ export default defineSite({
   id: 'vyskov',
   city: 'Vyškov',
   okres: 'Vyškov',
+  minPrice: '2 000', // minimální výkupní cena za kompletní auto (Kč)
 
   meta: {
     title: 'Autovraky Vyškov – výkup a ekologická likvidace aut, odtah zdarma',
-    description: 'Výkup autovraků ve Vyškově, Bučovicích, Slavkově i Rousínově. Odtah zdarma, výplata od 2 500 Kč, ekologická likvidace a zánik vozidla bez starostí. Tel. 731 071 218.',
+    description: 'Výkup autovraků ve Vyškově, Bučovicích, Slavkově i Rousínově. Odtah zdarma, výplata od 2 000 Kč, ekologická likvidace a zánik vozidla bez starostí. Tel. 731 071 218.',
   },
 
   hero: {
@@ -30,12 +31,12 @@ export default defineSite({
     title: 'Co pro vás na Vyškovsku zajistíme',
     lead: 'Jedna domluva po telefonu – a o auto se postaráme od naložení až po odhlášení z registru.',
     cards: [
-      { icon: 'Odtah.webp', title: 'Odtah autovraku zdarma', text: 'Pro auto přijedeme kamkoli v okrese Vyškov – k domu, do garáže, ke stodole i do autoservisu. Pojízdné být nemusí, naložíme ho sami.' },
-      { icon: 'Vyplata.webp', title: 'Výkup za hotové', text: 'Za kompletní osobní nebo malé užitkové auto (kategorie M1 a N1) vyplácíme od 2 500 Kč. Konkrétní částku vám řekneme předem do telefonu.' },
-      { icon: 'Ekologicka.webp', title: 'Ekologická likvidace', text: 'Vrak předáme do oprávněného zařízení ke sběru autovraků. Likvidace probíhá podle zákona o odpadech a vy za ni nic neplatíte.' },
-      { icon: 'Komplet.webp', title: 'Zánik vozidla v registru', text: 'Na základě plné moci vyřídíme zánik vozidla (dříve trvalé vyřazení) za vás. Ušetříte si cestu na registr vozidel ve Vyškově.' },
-      { icon: 'Flexibilita.webp', title: 'Odvoz i mimo pracovní dobu', text: 'Po dohodě přijedeme i večer, o víkendu nebo ve svátek – ať si kvůli vraku nemusíte brát dovolenou.' },
-      { icon: 'postaramese.webp', title: 'Výkup havarovaných aut', text: 'Mladší auta (zhruba od roku výroby 2015) po nehodě, s poruchou motoru nebo poškozená vandaly vykupujeme k dalšímu využití. Přepis na nového majitele zajistíme hned.' },
+      { image: 'odtah', title: 'Odtah autovraku zdarma', text: 'Pro auto přijedeme kamkoli v okrese Vyškov – k domu, do garáže, ke stodole i do autoservisu. Pojízdné být nemusí, naložíme ho sami.' },
+      { image: 'vykup', title: 'Výkup za hotové', text: 'Za kompletní osobní nebo malé užitkové auto (kategorie M1 a N1) vyplácíme od 2 000 Kč. Konkrétní částku vám řekneme předem do telefonu.' },
+      { image: 'ekologicka', title: 'Ekologická likvidace', text: 'Vrak předáme do oprávněného zařízení ke sběru autovraků. Likvidace probíhá podle zákona o odpadech a vy za ni nic neplatíte.' },
+      { image: 'zanik', title: 'Zánik vozidla v registru', text: 'Na základě plné moci vyřídíme zánik vozidla (dříve trvalé vyřazení) za vás. Ušetříte si cestu na registr vozidel ve Vyškově.' },
+      { image: 'mimo_dobu', title: 'Odvoz i mimo pracovní dobu', text: 'Po dohodě přijedeme i večer, o víkendu nebo ve svátek – ať si kvůli vraku nemusíte brát dovolenou.' },
+      { image: 'havarovana', title: 'Výkup havarovaných aut', text: 'Mladší auta (zhruba od roku výroby 2015) po nehodě, s poruchou motoru nebo poškozená vandaly vykupujeme k dalšímu využití. Přepis na nového majitele zajistíme hned.' },
     ],
   },
 
@@ -51,7 +52,7 @@ export default defineSite({
   },
 
   faq: [
-    { q: 'Kolik dostanu za autovrak ve Vyškově?', a: 'Za kompletní osobní nebo malé užitkové auto vyplácíme od 2 500 Kč. Výsledná částka záleží na typu a stavu vozu – stačí nám do telefonu říct značku, model, rok výroby a jestli autu nechybí motor nebo jiné větší díly. Cenu se dozvíte ještě před odvozem.' },
+    { q: 'Kolik dostanu za autovrak ve Vyškově?', a: 'Za kompletní osobní nebo malé užitkové auto vyplácíme od 2 000 Kč. Výsledná částka záleží na typu a stavu vozu – stačí nám do telefonu říct značku, model, rok výroby a jestli autu nechybí motor nebo jiné větší díly. Cenu se dozvíte ještě před odvozem.' },
     { q: 'Platím něco za odtah z obce mimo Vyškov?', a: 'Ne. Odtah je zdarma v celém okrese Vyškov – ať auto stojí přímo ve městě, v Bučovicích, nebo v malé obci na Drahanské vrchovině.' },
     { q: 'Musím být u odvozu osobně?', a: 'Nemusíte. Auto může předat kdokoli s vaší plnou mocí (podpis nemusí být ověřený) a s technickým průkazem. Vzor plné moci najdete výše v sekci Jak to funguje.' },
     { q: 'Co když nemám technický průkaz?', a: 'Zavolejte nám. I bez technického průkazu se situace dá většinou vyřešit – podle konkrétního případu vám vysvětlíme, co bude potřeba.' },

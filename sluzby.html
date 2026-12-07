@@ -112,82 +112,70 @@
       <div class="w-full max-w-screen-xl mx-auto px-4 md:px-8 relative z-10">
         <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-center mb-8 md:mb-16 text-[#FFD700] dark:text-yellow-400 tracking-wider drop-shadow-xl">Co nabízíme...</h1>
 
-<div class="grid md:grid-cols-2 gap-6 md:gap-8">
-  <!-- Box 1 - Lokální pokrytí -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0">
-        <img src="/src/assets/images/icons/Okoli.webp" alt="Okolí ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Lokální pokrytí</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Zajišťujeme likvidaci autovraků v okresech Brno-město, Brno-venkov, Vyškov, Břeclav a Blansko.</p>
-      </div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+  <!-- Lokální pokrytí -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/08_lokalni_pokryti-632.webp" srcset="/src/assets/images/services/08_lokalni_pokryti-632.webp 632w, /src/assets/images/services/08_lokalni_pokryti-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Mapa působnosti: okresy Blansko, Brno-město, Brno-venkov, Vyškov a Břeclav" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Lokální pokrytí</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Zajišťujeme likvidaci autovraků v okresech Brno-město, Brno-venkov, Vyškov, Břeclav a Blansko.</p>
     </div>
   </div>
 
-  <!-- Box 2 - Odtah zdarma (Right column - Image on right) -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Odtah zdarma</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Vozidlo naložíme a odtáhneme ve smluvený čas na smluveném místě – zcela ZDARMA.</p>
-      </div>
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0 order-first md:order-last">
-        <img src="/src/assets/images/icons/Odtah.webp" alt="Odtah ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
+  <!-- Odtah zdarma -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/01_odtah-632.webp" srcset="/src/assets/images/services/01_odtah-632.webp 632w, /src/assets/images/services/01_odtah-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Odtahový vůz s naloženým autovrakem na plošině" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Odtah zdarma</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Vozidlo naložíme a odtáhneme ve smluvený čas na smluveném místě – zcela ZDARMA.</p>
     </div>
   </div>
 
-  <!-- Box 3 - Férové výkupní ceny (Left column - Image on left) -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0">
-        <img src="/src/assets/images/icons/Vyplata.webp" alt="Vyplata ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Férové výkupní ceny</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Za každé kompletní vozidlo, určené k likvidaci vyplácíme od 2500 Kč. Výše výkupní částky je stanovena individuálně a závisí na konkrétním typu vozidla. Tato nabídka platí pro běžné osobní a užitkové (nákladní) automobily kategorie M1 a N1. U ostatních typů a kategorií vozidel se cena stanovuje zcela individuálně.</p>
-      </div>
+  <!-- Férové výkupní ceny -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/02_vykup-632.webp" srcset="/src/assets/images/services/02_vykup-632.webp 632w, /src/assets/images/services/02_vykup-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Ruka podává bankovky nad starým osobním autem" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Férové výkupní ceny</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Za každé kompletní vozidlo, určené k likvidaci vyplácíme od 2500 Kč. Výše výkupní částky je stanovena individuálně a závisí na konkrétním typu vozidla. Tato nabídka platí pro běžné osobní a užitkové (nákladní) automobily kategorie M1 a N1. U ostatních typů a kategorií vozidel se cena stanovuje zcela individuálně.</p>
     </div>
   </div>
 
-  <!-- Box 4 - Ekologická likvidace (Right column - Image on right) -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Ekologická likvidace</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Zajištujeme šetrnou ekologickou likvidaci autovraků podle platného zákona 185/2001 Sb. o nebezpečných odpadech. Tento zákon ukládá majitelům vozidel s ukončenou životností tyto vozidla řádně předat k ekologické likvidaci do zařízení k tomu určeným. Současná legislativa zároveň neumožnuje (vyjma krádeže vozidla) provedení zániku vozidla v registru silničních vozidel na základě jiného důvodu než řádné ekologické likvidace vozidla. <a href="ekologicka-likvidace-vozidel.html" class="text-green-700 dark:text-green-500 underline">Zjistit více →</a></p>
-      </div>
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0 order-first md:order-last">
-        <img src="/src/assets/images/icons/Ekologicka.webp" alt="Eko ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
+  <!-- Ekologická likvidace -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/03_ekologicka-632.webp" srcset="/src/assets/images/services/03_ekologicka-632.webp 632w, /src/assets/images/services/03_ekologicka-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Autovrak, pneumatiky, baterie a díly připravené k recyklaci" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Ekologická likvidace</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Zajištujeme šetrnou ekologickou likvidaci autovraků podle platného zákona 185/2001 Sb. o nebezpečných odpadech. Tento zákon ukládá majitelům vozidel s ukončenou životností tyto vozidla řádně předat k ekologické likvidaci do zařízení k tomu určeným. Současná legislativa zároveň neumožnuje (vyjma krádeže vozidla) provedení zániku vozidla v registru silničních vozidel na základě jiného důvodu než řádné ekologické likvidace vozidla. <a href="ekologicka-likvidace-vozidel.html" class="text-green-700 dark:text-green-500 underline">Zjistit více →</a></p>
     </div>
   </div>
 
-  <!-- Box 5 - Časová flexibilita (Left column - Image on left) -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0">
-        <img src="/src/assets/images/icons/Flexibilita.webp" alt="Cas ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Časová flexibilita</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Jsme schopni se přizpůsobit časovým potřebám a možnostem zákazníka a realizovat odtah autovraku i ve večerních hodinách, víkendech a svátcích. Vše je na individuální dohodě.</p>
-      </div>
+  <!-- Časová flexibilita -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/05_mimo_dobu-632.webp" srcset="/src/assets/images/services/05_mimo_dobu-632.webp 632w, /src/assets/images/services/05_mimo_dobu-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Odtahový vůz s autovrakem večer před rodinným domem" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Časová flexibilita</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Jsme schopni se přizpůsobit časovým potřebám a možnostem zákazníka a realizovat odtah autovraku i ve večerních hodinách, víkendech a svátcích. Vše je na individuální dohodě.</p>
     </div>
   </div>
 
-  <!-- Box 6 - Kompletní servis (Right column - Image on right) -->
-  <div class="bg-gray-300 dark:bg-grayish-800 p-4 md:p-6 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="flex flex-col md:flex-row items-center md:items-start gap-4 md:gap-6">
-      <div class="flex-1">
-        <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2 text-center md:text-left">Kompletní servis</h2>
-        <p class="text-sm md:text-base text-gray-700 dark:text-gray-300 text-center md:text-left">Garantujeme zajištění kompletní služby Ekologické likvidace vozidla od jeho odtahu, přes samotnou likvidaci, až po vyřízení zániku vozidla v registru silničních vozidel a předání všech dokumentů.</p>
-      </div>
-      <div class="w-20 md:w-24 flex justify-center flex-shrink-0 order-first md:order-last">
-        <img src="/src/assets/images/icons/Komplet.webp" alt="Komplet ikona" width="96" height="96" class="h-20 md:h-24" loading="lazy">
-      </div>
+  <!-- Kompletní servis -->
+  <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-300 dark:bg-grayish-800 text-center">
+    <div class="aspect-[3/2] overflow-hidden">
+      <img src="/src/assets/images/services/06_kompletni_servis-632.webp" srcset="/src/assets/images/services/06_kompletni_servis-632.webp 632w, /src/assets/images/services/06_kompletni_servis-1264.webp 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="Odtahový vůz s autovrakem, protokol s fajfkou a symbol recyklace" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]">
+    </div>
+    <div class="p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-semibold text-green-600 dark:text-green-300 mb-2">Kompletní servis</h2>
+      <p class="text-sm md:text-base text-gray-700 dark:text-gray-300">Garantujeme zajištění kompletní služby Ekologické likvidace vozidla od jeho odtahu, přes samotnou likvidaci, až po vyřízení zániku vozidla v registru silničních vozidel a předání všech dokumentů.</p>
     </div>
   </div>
 </div>

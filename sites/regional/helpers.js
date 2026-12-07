@@ -16,12 +16,41 @@ const esc = s => String(s)
 
 const CARD = 'bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-4 md:p-5 text-center'
 
+// Ilustrace do dlaždic služeb: src/assets/images/services/<soubor>-{632,1264}.webp (3:2)
+export const SERVICE_IMAGES = {
+  odtah:      { file: '01_odtah',            alt: 'Odtahový vůz s naloženým autovrakem na plošině' },
+  vykup:      { file: '02_vykup',            alt: 'Ruka podává bankovky nad starým osobním autem' },
+  ekologicka: { file: '03_ekologicka',       alt: 'Autovrak, pneumatiky, baterie a díly připravené k recyklaci' },
+  zanik:      { file: '04_zanik',            alt: 'Technický průkaz s razítkem, klíče od auta a pero na stole' },
+  mimo_dobu:  { file: '05_mimo_dobu',        alt: 'Odtahový vůz s autovrakem večer před rodinným domem' },
+  kompletni:  { file: '06_kompletni_servis', alt: 'Odtahový vůz s autovrakem, protokol s fajfkou a symbol recyklace' },
+  havarovana: { file: '07_havarovana',       alt: 'Havarované SUV s poškozenou přídí a odtahový vůz' },
+}
+
 const card = ({ icon, title, text }) => `
             <div class="${CARD}">
               <img src="/src/assets/images/icons/${icon}" alt="" width="80" height="80" class="mx-auto mb-3 h-16 md:h-20 w-auto" loading="lazy" />
               <h3 class="text-base md:text-lg font-semibold mb-2 text-green-600 dark:text-green-300">${title}</h3>
               <p class="text-sm md:text-base text-gray-600 dark:text-gray-400">${text}</p>
             </div>`
+
+// Dlaždice služby s ilustrací nahoře; bez `image` zůstává dlaždice s ikonou
+const serviceCard = c => {
+  if (!c.image) return card(c)
+  const img = SERVICE_IMAGES[c.image]
+  if (!img) throw new Error(`Neznámá ilustrace "${c.image}"`)
+  const src = w => `/src/assets/images/services/${img.file}-${w}.webp`
+  return `
+            <div class="group flex flex-col h-full overflow-hidden rounded-xl bg-gray-100/95 dark:bg-grayish-800/95 text-center">
+              <div class="aspect-[3/2] overflow-hidden">
+                <img src="${src(632)}" srcset="${src(632)} 632w, ${src(1264)} 1264w" sizes="(min-width: 1024px) 390px, (min-width: 640px) 50vw, 100vw" width="1264" height="848" alt="${esc(img.alt)}" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
+              </div>
+              <div class="p-4 md:p-5">
+                <h3 class="text-base md:text-lg font-semibold mb-2 text-green-600 dark:text-green-300">${c.title}</h3>
+                <p class="text-sm md:text-base text-gray-600 dark:text-gray-400">${c.text}</p>
+              </div>
+            </div>`
+}
 
 const faqItem = ({ q, a }) => `
             <details class="group bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-4 md:p-5">
@@ -76,10 +105,10 @@ function switcher(currentId) {
 
 // Fakta o firmě – stejná pro všechny regiony
 const WHY = [
-  { icon: 'Certifikat.webp', title: 'Přes 10 let praxe', text: 'Autovraky na jižní Moravě vykupujeme a likvidujeme více než deset let. Za tu dobu jsme pomohli tisícům zákazníků.' },
-  { icon: 'Odtah.webp', title: 'Vlastní odtahové vozy', text: 'Jezdíme se třemi odtahovými speciály Iveco Daily. S přívěsem odvezeme i více aut najednou.' },
-  { icon: 'Hotovo.webp', title: 'Protokol hned na místě', text: 'Při naložení vždy dostanete protokol o převzetí s razítkem a podpisem. Nikdy nezůstanete bez dokladu.' },
-  { icon: 'Komplet.webp', title: 'Žádné skryté poplatky', text: 'Odtah, likvidace i vyřízení zániku vozidla jsou zdarma. Cenu za auto znáte předem.' },
+  { icon: 'svg/praxe.svg', title: 'Přes 10 let praxe', text: 'Autovraky na jižní Moravě vykupujeme a likvidujeme více než deset let. Za tu dobu jsme pomohli tisícům zákazníků.' },
+  { icon: 'svg/odtah.svg', title: 'Vlastní odtahové vozy', text: 'Jezdíme se třemi odtahovými speciály Iveco Daily. S přívěsem odvezeme i více aut najednou.' },
+  { icon: 'svg/protokol.svg', title: 'Protokol hned na místě', text: 'Při naložení vždy dostanete protokol o převzetí s razítkem a podpisem. Nikdy nezůstanete bez dokladu.' },
+  { icon: 'svg/komplet.svg', title: 'Žádné skryté poplatky', text: 'Odtah, likvidace i vyřízení zániku vozidla jsou zdarma. Cenu za auto znáte předem.' },
 ]
 
 export function defineSite(s) {
@@ -134,6 +163,7 @@ export function defineSite(s) {
     brand,
     city: s.city,
     okres: s.okres,
+    minPrice: s.minPrice.replace(' ', '&nbsp;'),
     logoWidth: String(LOGO_WIDTH[s.id]),
     year: String(new Date().getFullYear()),
 
@@ -147,7 +177,7 @@ export function defineSite(s) {
     hero: s.hero,
     switcher: switcher(s.id),
     intro: { ...s.intro, html: s.intro.paragraphs.map(p => `<p>${p}</p>`).join('\n              ') },
-    services: { ...s.services, cards: s.services.cards.map(card).join('') },
+    services: { ...s.services, cards: s.services.cards.map(serviceCard).join('') },
     area: {
       title: s.area.title,
       html: `<p>${s.area.text}</p>`,

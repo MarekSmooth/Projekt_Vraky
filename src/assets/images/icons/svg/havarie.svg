@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 36 36" fill="none" stroke="#16a34a" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- tabler:car-crash (MIT) -->
+  <circle cx="12" cy="12" r="18" fill="#16a34a" fill-opacity="0.12" stroke="none" />
+  <path d="M10 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M7 6l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-5m0 -6h8m-6 0v-5m2 0h-4" />
+  <path d="M14 8v-2" stroke="#eab308" />
+  <path d="M19 12h2" stroke="#eab308" />
+  <path d="M17.5 15.5l1.5 1.5" stroke="#eab308" />
+  <path d="M17.5 8.5l1.5 -1.5" stroke="#eab308" />
+</svg>
