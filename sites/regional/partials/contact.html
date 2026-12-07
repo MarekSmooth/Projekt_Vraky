@@ -17,12 +17,13 @@
                 <p>Sobota: 9:00–14:00</p>
                 <p>Neděle: zavřeno</p>
                 <p class="pt-2 text-gray-600 dark:text-gray-400">Odvoz auta je po dohodě možný i večer, o víkendu nebo ve svátek.</p>
+                <img src="/src/assets/images/services/10_kontakt_vrak-688.webp" srcset="/src/assets/images/services/10_kontakt_vrak-688.webp 688w, /src/assets/images/services/10_kontakt_vrak-1376.webp 1376w" sizes="(min-width: 768px) 560px, 100vw" width="1376" height="461" alt="Havarovaný starý sedan a odtahový vůz s majákem v pozadí" class="!mt-4 w-full h-auto rounded-lg" loading="lazy" />
               </div>
             </div>
 
-            <div class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-5 md:p-6">
+            <div class="bg-gray-100/95 dark:bg-grayish-800/95 rounded-xl p-5 md:p-6 flex flex-col">
               <h3 class="text-base md:text-lg font-semibold mb-4 text-green-600 dark:text-green-300">Napište nám</h3>
-              <form id="contact-form" class="space-y-3 md:space-y-4">
+              <form id="contact-form" class="flex-1 flex flex-col justify-between gap-3 md:gap-4">
                 <input type="hidden" name="access_key" value="51102dd3-4ce9-407d-acf8-f859ef14866a" />
                 <input type="hidden" name="subject" value="Nová poptávka z {{domain}}" />
                 <input type="hidden" name="from_name" value="{{brand}} – web formulář" />
@@ -44,10 +45,12 @@
                   <label for="message" class="block text-xs md:text-sm font-medium text-gray-600 dark:text-gray-400 mb-1">Zpráva</label>
                   <textarea id="message" name="message" rows="4" placeholder="{{formPlaceholder}}" class="w-full px-3 md:px-4 py-2 text-sm md:text-base rounded bg-white dark:bg-gray-600 border border-gray-300 dark:border-gray-500 text-gray-900 dark:text-white focus:ring-2 focus:ring-green-500 focus:border-transparent" required></textarea>
                 </div>
+                <div class="space-y-3">
                 <button type="submit" id="submit-btn" class="w-full bg-green-600 dark:bg-green-800 text-white py-2 md:py-3 text-sm md:text-base rounded-lg font-semibold hover:bg-green-700 dark:hover:bg-green-900 transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
                   Odeslat poptávku
                 </button>
                 <p class="text-xs text-gray-500 dark:text-gray-400">Odesláním souhlasíte se <a href="gdpr.html" class="underline">zpracováním osobních údajů</a>.</p>
+                </div>
 
                 <div id="form-success" class="hidden text-center p-3 rounded-lg bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 text-sm font-medium">
                   ✅ Zpráva odeslána! Ozveme se vám co nejdříve.
