@@ -191,6 +191,15 @@ export function defineSite(s) {
     formPlaceholder: esc(s.formPlaceholder),
     footerLinks: others.map(o => link(o, 'hover:underline hover:text-white')).join('\n              '),
     jsonld: JSON.stringify(jsonld, null, 2).replace(/</g, '\\u003c'),
+    faqJsonld: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: s.faq.map(({ q, a }) => ({
+        '@type': 'Question',
+        name: q,
+        acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') },
+      })),
+    }, null, 2).replace(/</g, '\\u003c'),
 
     legacyRedirects: (s.legacyRedirects ?? [])
       .map(([from, to]) => `  RewriteRule ^${from}$ ${to} [R=301,L,NE]`)
