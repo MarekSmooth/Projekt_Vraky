@@ -20,6 +20,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/src/styles/main.css" />
     <script type="module" src="/src/scripts/main.js"></script>
+    <script type="module" src="/src/scripts/reveal.js"></script>
   </head>
   <body class="bg-white text-gray-900 dark:bg-[#1a1a1a] dark:text-gray-300" data-bg="fixed">
     <div class="site-bg"></div>
@@ -107,57 +108,173 @@
       </div>
     </nav>
 
-    <!-- O nás sekce - Section 1 (Lighter) -->
+    <!-- O nás – sekce se střídavým rozložením -->
     <section class="relative min-h-screen py-12 md:py-20 px-4 md:px-6">
-      <div class="w-full max-w-screen-xl mx-auto px-4 md:px-8 relative z-10">
-        <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-center mb-8 md:mb-16 text-[#FFD700] dark:text-yellow-400 tracking-wider drop-shadow-xl">O nás</h1>
+      <div class="w-full max-w-screen-xl mx-auto px-0 md:px-8 relative z-10 space-y-14 md:space-y-20">
 
-        <div class="space-y-6 md:space-y-8">
-          <!-- Box 1 -->
-          <div class="bg-gray-300 dark:bg-grayish-800 p-3 md:p-4 rounded-xl hover:transform hover:scale-105 transition-transform">
-            <div class="text-center">
-              <p class="text-sm md:text-base text-gray-600 dark:text-gray-400">Naše společnost zajištuje <b>ekologickou likvidaci všech druhů autovraků</b> po celému Jihomoravském kraji. Po dohodě možno i v jiných krajích. Tato <b>služba je na jižní moravě ve vyznačených lokalitách zcela bezplatná</b>, včetně odtahu vozidla určeného k likvidaci. Za každé kompletní vozidlo určené k likvidaci, vyplácíme finanční bonus od 2500 Kč za kompletní autovrak. Výše výkupní ceny je zcela individuální a závisí na konkrétním typu vozidla. Po dohodě můžeme vyřídit zánik vozidla (dříve trvalé vyřazení) v registru vozidel za vás a to zcela zdarma... Jinými slovy: <b>na úřad jdeme za vás.</b></p>
+          <!-- Úvod -->
+          <header data-reveal class="text-center">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 md:mb-6 text-[#FFD700] dark:text-yellow-400 tracking-wider drop-shadow-xl">O nás</h1>
+            <p class="text-lg md:text-2xl font-semibold text-white dark:text-gray-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] max-w-[640px] mx-auto text-balance">Rodinná firma z jižní Moravy, která se autovrakům věnuje přes 10&nbsp;let.</p>
+            <ul class="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4 mt-8 md:mt-10">
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-4 md:p-6">
+                <span class="block text-3xl md:text-5xl font-extrabold text-green-600 dark:text-green-400">10+</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">let na trhu</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-4 md:p-6">
+                <span class="block text-3xl md:text-5xl font-extrabold text-green-600 dark:text-green-400">3</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">odtahové vozy</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-4 md:p-6">
+                <span class="block text-3xl md:text-5xl font-extrabold text-green-600 dark:text-green-400">Tisíce</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">spokojených zákazníků</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-4 md:p-6">
+                <span class="block text-3xl md:text-5xl font-extrabold text-green-600 dark:text-green-400">5</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">okresů jižní Moravy</span>
+              </li>
+            </ul>
+          </header>
+
+          <section id="kdo-jsme" data-reveal class="bg-gray-100 dark:bg-grayish-800 rounded-2xl p-5 md:p-10 grid md:grid-cols-2 gap-6 md:gap-10 items-center">
+            <div class="">
+              <h2 class="text-2xl md:text-3xl font-bold text-green-600 dark:text-green-400 text-balance mb-4">Ekologická likvidace bez starostí</h2>
+              <div class="space-y-4 text-base md:text-lg leading-relaxed text-gray-700 dark:text-gray-300 max-w-[65ch]">
+                <p>Naše společnost zajišťuje ekologickou likvidaci všech druhů autovraků po celém Jihomoravském kraji, po dohodě i v jiných krajích. Ve vyznačených lokalitách na jižní Moravě je tato služba zcela bezplatná, včetně odtahu vozidla.</p>
+                <p>Za každé kompletní vozidlo určené k likvidaci vyplácíme finanční bonus – od 2&nbsp;500&nbsp;Kč v okresech Brno-město, Brno-venkov a Břeclav, od 2&nbsp;000&nbsp;Kč na Vyškovsku a Blanensku. Výše výkupní ceny je individuální a závisí na konkrétním typu vozidla.</p>
+                <p>Po dohodě za vás zdarma vyřídíme i zánik vozidla (dříve trvalé vyřazení) v registru vozidel. Jinými slovy: <b>na úřad jdeme za vás.</b></p>
+              </div>
             </div>
-          </div>
-
-          <!-- Box 2 -->
-          <div class="bg-gray-300 dark:bg-grayish-800 p-3 md:p-4 rounded-xl hover:transform hover:scale-105 transition-transform">
-            <div class="text-center">
-              <p class="text-sm md:text-base text-gray-600 dark:text-gray-400">Dále nabízíme možnost výkupu vozidel k dalšímu využití, <b>(vozy zpravidla od roku výroby cca 2015 a novější)</b>, zpravidla havarovaných, mechanicky poškozených, vandalizovaných apod. Příčemž této variantě vždy <b>garantujeme neprodlenou změnu vlastníka a provozovatele v registru vozidel (přepis vozidla)</b>. Naším hnacím motorem je především individuální přístup a spokojenost zákazníků. Snažíme se maximálně vyjít vstříc vašim požadavkům, např. svoz vozidel, určených k likvidaci je po dohodě možný i ve večerních hodinách , či o víkendech, nebo svátcích, samozřejmě dle aktuální časové vytíženosti... </p>
+            <div class="order-first md:order-2">
+              <img src="/src/assets/images/services/01_odtah-632.webp" srcset="/src/assets/images/services/01_odtah-632.webp 632w, /src/assets/images/services/01_odtah-1264.webp 1264w" sizes="(min-width: 768px) 560px, 100vw" width="1264" height="848" alt="Odtahový vůz s naloženým autovrakem na plošině" loading="lazy" class="w-full h-auto rounded-xl" />
             </div>
-          </div>
+          </section>
 
-          <!-- Box 3 -->
-          <div class="bg-gray-300 dark:bg-grayish-800 p-3 md:p-4 rounded-xl hover:transform hover:scale-105 transition-transform">
-            <div class="text-center">
-              <p class="text-sm md:text-base text-gray-600 dark:text-gray-400">Již jsme se setkali se situacemi, kdy majitelé autovraků naletěli pochybným lidem, kteří slibovali likvidaci jejich vraku. Majitelé vozidlo odevzdali a potřebné dokumenty k ekologické likvidaci, ani samotný autovrak již nikdy neviděli - v takovém případě již nijak není možné vozidlo ekologicky zlikvidovat v souladu se zákonem (nemožnost zrušení zákonného ručení, vůz je stále v evidenci atd.). Tohle se vám u nás stát nemůže, protože vždy, když odvážíme vrak, ihned na místě vydáváme protokol o převzetí vozidla k likvidaci s razítkem a podpisem. <b> provedené ekologické likvidaci vozidla nebo jeho zániku v registru vozidel vždy neprodleně předáváme potřebné dokumenty jeho vlastníkovi.</b> Můžete nám věřit, <b>svěřte EKO likvidaci vašeho nepotřebného vozu profesionálům!</b></p>
+          <section id="vykup" data-reveal class="bg-gray-100 dark:bg-grayish-800 rounded-2xl p-5 md:p-10 grid md:grid-cols-2 gap-6 md:gap-10 items-center">
+            <div class="md:order-2">
+              <h2 class="text-2xl md:text-3xl font-bold text-green-600 dark:text-green-400 text-balance mb-4">Výkup mladších a havarovaných vozů</h2>
+              <div class="space-y-4 text-base md:text-lg leading-relaxed text-gray-700 dark:text-gray-300 max-w-[65ch]">
+                <p>Nabízíme také výkup vozidel k dalšímu využití – zpravidla vozů od roku výroby cca 2015 a novějších, které jsou havarované, mechanicky poškozené nebo vandalizované. U této varianty vždy garantujeme neprodlenou změnu vlastníka a provozovatele v registru vozidel (přepis vozidla).</p>
+                <p>Naším hnacím motorem je individuální přístup a spokojenost zákazníků. Snažíme se maximálně vyjít vstříc vašim požadavkům – svoz vozidel k likvidaci je po dohodě možný i ve večerních hodinách, o víkendech nebo ve svátcích, samozřejmě podle aktuální vytíženosti.</p>
+              </div>
             </div>
-          </div>
-
-          <!-- Box 4 -->
-          <div class="bg-gray-300 dark:bg-grayish-800 p-3 md:p-4 rounded-xl hover:transform hover:scale-105 transition-transform">
-            <div class="text-center">
-              <p class="text-sm md:text-base text-gray-600 dark:text-gray-400"><b>Náš vozový park disponuje třemi odtahovými speciály Iveco Daily s ložnou plochou 490, 510 a 520 cm.</b> Všechny naše uvedené vozy mohou být doplněny o připojení přívěsu na přepravu dalšího vozidla, takže <b>je možný odvoz jednoho až teoreticky šesti vozidel najednou.</b></p>
+            <div class="order-first md:order-1">
+              <img src="/src/assets/images/services/07_havarovana-632.webp" srcset="/src/assets/images/services/07_havarovana-632.webp 632w, /src/assets/images/services/07_havarovana-1264.webp 1264w" sizes="(min-width: 768px) 560px, 100vw" width="1264" height="848" alt="Havarované SUV s poškozenou přídí a odtahový vůz" loading="lazy" class="w-full h-auto rounded-xl" />
             </div>
-          </div>
+          </section>
 
-        <!-- Box 5 -->
-        <div class="bg-gray-300 dark:bg-grayish-800 p-3 md:p-4 rounded-xl hover:transform hover:scale-105 transition-transform">
-    <div class="text-center">
-      <p class="text-sm md:text-base text-gray-600 dark:text-gray-400"><b>Můžete nám důvěřovat:</b><br>
-        - více jak 10 let na trhu<br>
-        - tisíce spokojených klientů<br>
-        - garance vystavení protokolu o převzetí vozidla a likvidačního protokolu<br>
-        - odtah autovraku je na jižní Moravě ve vyznačených lokalitách vždy zdarma<br>
-        - zdarma vyřešíme zánik vozidla na úřadě
-      </p>
-    </div>
-  </div>
-</div>
+          <section id="proc-nam-verit" data-reveal class="bg-gray-100 dark:bg-grayish-800 rounded-2xl p-5 md:p-10 grid md:grid-cols-2 gap-6 md:gap-10 items-center">
+            <div class="">
+              <h2 class="text-2xl md:text-3xl font-bold text-green-600 dark:text-green-400 text-balance mb-4">U nás nezůstanete bez dokladu</h2>
+              <div class="space-y-4 text-base md:text-lg leading-relaxed text-gray-700 dark:text-gray-300 max-w-[65ch]">
+                <div class="flex gap-3 md:gap-4 items-start border-l-4 border-[#FFD700] dark:border-yellow-400 bg-white dark:bg-black/20 rounded-lg p-4 md:p-5">
+                  <img src="/src/assets/images/icons/svg/varovani.svg" alt="" width="48" height="48" class="w-10 h-10 md:w-12 md:h-12 shrink-0" />
+                  <p>Již jsme se setkali se situacemi, kdy majitelé autovraků naletěli pochybným lidem, kteří slibovali likvidaci jejich vraku. Majitelé vozidlo odevzdali, ale potřebné dokumenty k ekologické likvidaci ani samotný autovrak už nikdy neviděli. V takovém případě už není možné vozidlo ekologicky zlikvidovat v souladu se zákonem – nelze zrušit povinné ručení, vůz zůstává v evidenci atd.</p>
+                </div>
+                <p>Tohle se vám u nás stát nemůže. Vždy, když odvážíme vrak, vydáváme ihned na místě protokol o převzetí vozidla k likvidaci s razítkem a podpisem. Po provedené ekologické likvidaci nebo zániku vozidla v registru předáváme potřebné dokumenty vlastníkovi vždy neprodleně.</p>
+                <p><b>Můžete nám věřit – svěřte ekologickou likvidaci svého nepotřebného vozu profesionálům!</b></p>
+              </div>
+            </div>
+            <div class="order-first md:order-2">
+              <img src="/src/assets/images/services/04_zanik-632.webp" srcset="/src/assets/images/services/04_zanik-632.webp 632w, /src/assets/images/services/04_zanik-1264.webp 1264w" sizes="(min-width: 768px) 560px, 100vw" width="1264" height="848" alt="Technický průkaz s razítkem, klíče od auta a pero na stole" loading="lazy" class="w-full h-auto rounded-xl" />
+            </div>
+          </section>
 
-        <p class="text-center text-green-400 dark:text-green-300 font-bold text-xl md:text-3xl mt-10">
-          V případě zájmu, nebo jakéhokoliv dotazu neváhejte zavolat <a href="tel:+420731071218" class="text-green-400 dark:text-green-300 hover:text-green-300 dark:hover:text-green-200 underline">+420 731 071 218</a>
-        </p>
+          <!-- Vozový park -->
+          <section id="vozovy-park" data-reveal class="bg-gray-100 dark:bg-grayish-800 rounded-2xl p-5 md:p-10">
+            <h2 class="text-2xl md:text-3xl font-bold text-green-600 dark:text-green-400 text-balance mb-6">Náš vozový park</h2>
+            <img src="/src/assets/images/services/11_vozovy_park-688.webp" srcset="/src/assets/images/services/11_vozovy_park-688.webp 688w, /src/assets/images/services/11_vozovy_park-1376.webp 1376w" sizes="(min-width: 1280px) 1150px, 100vw" width="1376" height="768" alt="Tři odtahové vozy Vraky Brno, na jednom z nich naložené osobní auto" loading="lazy" class="w-full aspect-video md:aspect-[21/9] object-cover object-[center_55%] rounded-xl" />
+            <ul class="grid sm:grid-cols-3 gap-3 md:gap-4 mt-6">
+              <li class="bg-white dark:bg-black/20 rounded-xl p-4 md:p-5">
+                <span class="block text-xl md:text-2xl font-bold text-green-600 dark:text-green-400">3× Iveco Daily</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">Tři odtahové speciály</span>
+              </li>
+              <li class="bg-white dark:bg-black/20 rounded-xl p-4 md:p-5">
+                <span class="block text-xl md:text-2xl font-bold text-green-600 dark:text-green-400">490, 510 a 520 cm</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">Délka ložné plochy</span>
+              </li>
+              <li class="bg-white dark:bg-black/20 rounded-xl p-4 md:p-5">
+                <span class="block text-xl md:text-2xl font-bold text-green-600 dark:text-green-400">Až 6 vozidel</span>
+                <span class="block mt-1 text-sm md:text-base text-gray-600 dark:text-gray-400">Najednou díky přívěsům</span>
+              </li>
+            </ul>
+            <p class="mt-6 text-base md:text-lg leading-relaxed text-gray-700 dark:text-gray-300 max-w-[65ch]">Všechny naše vozy lze doplnit o přívěs na přepravu dalšího vozidla, takže najednou odvezeme jedno až teoreticky šest vozidel.</p>
+          </section>
+
+          <!-- Můžete nám důvěřovat -->
+          <section id="duvera" data-reveal>
+            <h2 class="text-2xl md:text-4xl font-bold text-center text-green-400 text-balance mb-6 md:mb-10">Můžete nám důvěřovat</h2>
+            <ul class="grid lg:grid-cols-6 gap-4 md:gap-6">
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex items-center gap-4 lg:col-span-2">
+                <img src="/src/assets/images/icons/svg/praxe.svg" alt="" width="64" height="64" class="w-14 h-14 md:w-16 md:h-16 shrink-0" loading="lazy" />
+                <span class="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-200">Více než 10 let na trhu</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex items-center gap-4 lg:col-span-2">
+                <img src="/src/assets/images/icons/svg/spokojenost.svg" alt="" width="64" height="64" class="w-14 h-14 md:w-16 md:h-16 shrink-0" loading="lazy" />
+                <span class="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-200">Tisíce spokojených klientů</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex items-center gap-4 lg:col-span-2">
+                <img src="/src/assets/images/icons/svg/protokol.svg" alt="" width="64" height="64" class="w-14 h-14 md:w-16 md:h-16 shrink-0" loading="lazy" />
+                <span class="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-200">Garance vystavení protokolu o převzetí a likvidačního protokolu</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex items-center gap-4 lg:col-span-2 lg:col-start-2">
+                <img src="/src/assets/images/icons/svg/odtahovka.svg" alt="" width="64" height="64" class="w-14 h-14 md:w-16 md:h-16 shrink-0" loading="lazy" />
+                <span class="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-200">Odtah autovraku ve vyznačených lokalitách na jižní Moravě vždy zdarma</span>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex items-center gap-4 lg:col-span-2">
+                <img src="/src/assets/images/icons/svg/razitko.svg" alt="" width="64" height="64" class="w-14 h-14 md:w-16 md:h-16 shrink-0" loading="lazy" />
+                <span class="text-base md:text-lg font-semibold text-gray-800 dark:text-gray-200">Zánik vozidla na úřadě vyřídíme zdarma</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Recenze z Google – ukázka, doslovné texty z profilu firmy -->
+          <section id="recenze" data-reveal>
+            <h2 class="text-2xl md:text-4xl font-bold text-center text-green-400 text-balance mb-4">Co o nás říkají zákazníci</h2>
+            <p class="flex items-center justify-center gap-3 mb-6 md:mb-10 text-white dark:text-gray-200 font-semibold drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
+              <span class="text-3xl md:text-4xl font-extrabold">5,0</span>
+              <span class="text-[#FFD700] dark:text-yellow-400 tracking-wider text-xl md:text-2xl" aria-hidden="true">★★★★★</span>
+              <span class="text-base md:text-lg">11 recenzí na Google</span>
+            </p>
+            <ul class="grid md:grid-cols-3 gap-4 md:gap-6">
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex flex-col">
+                <figure class="flex flex-col h-full">
+                  <span class="sr-only">Hodnocení 5 z 5</span><span class="text-[#FFD700] dark:text-yellow-400 tracking-wider text-lg mb-3" aria-hidden="true">★★★★★</span>
+                  <blockquote class="flex-1 text-base leading-relaxed text-gray-700 dark:text-gray-300">„V dnešní době neskutečně profesionální přístup, majitel velice ochotný a vstřícný, jak při telefononickém tak i osobním jednání. Vše co bylo ujednáno, bylo splněno. Nemohu jinak, než vřele tuto firmu jen doporučit.“</blockquote>
+                  <figcaption class="mt-4 font-semibold text-gray-800 dark:text-gray-200">Lenka R.</figcaption>
+                </figure>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex flex-col">
+                <figure class="flex flex-col h-full">
+                  <span class="sr-only">Hodnocení 5 z 5</span><span class="text-[#FFD700] dark:text-yellow-400 tracking-wider text-lg mb-3" aria-hidden="true">★★★★★</span>
+                  <blockquote class="flex-1 text-base leading-relaxed text-gray-700 dark:text-gray-300">„Výborný profi přístup a jasná domluva. Vše proběhlo tak jak mělo a vyřízení věcí s registrem vozidel byl navíc i vítaný bonus.“</blockquote>
+                  <figcaption class="mt-4 font-semibold text-gray-800 dark:text-gray-200">Václav K.</figcaption>
+                </figure>
+              </li>
+              <li class="bg-gray-100 dark:bg-grayish-800 rounded-xl p-5 md:p-6 flex flex-col">
+                <figure class="flex flex-col h-full">
+                  <span class="sr-only">Hodnocení 5 z 5</span><span class="text-[#FFD700] dark:text-yellow-400 tracking-wider text-lg mb-3" aria-hidden="true">★★★★★</span>
+                  <blockquote class="flex-1 text-base leading-relaxed text-gray-700 dark:text-gray-300">„Super přístup, pan majitel je prostě borec, který vše zařídí jak má. A co řekne to splní. Chtěl bych tuto firmu jen vřele doporučit všem!“</blockquote>
+                  <figcaption class="mt-4 font-semibold text-gray-800 dark:text-gray-200">Zdeněk</figcaption>
+                </figure>
+              </li>
+            </ul>
+            <div class="text-center mt-6 md:mt-8">
+              <a href="https://share.google/Pv63UEIacUZdXuKmq" target="_blank" rel="noopener" class="inline-block bg-green-600 dark:bg-green-800 text-white px-6 md:px-8 py-3 rounded-lg font-semibold hover:bg-green-700 dark:hover:bg-green-900 transition-colors">Všechny recenze na Google →</a>
+              <p class="mt-3 text-xs md:text-sm text-white/80 dark:text-gray-400 drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">Ukázka recenzí z našeho profilu na Google. Texty jsou převzaté beze změn.</p>
+            </div>
+          </section>
+
+          <!-- Výzva -->
+          <section data-reveal class="bg-green-800 dark:bg-green-900 rounded-2xl p-6 md:p-12 text-center">
+            <h2 class="text-2xl md:text-4xl font-bold text-white mb-3 text-balance">Máte doma vrak? Zavolejte nám.</h2>
+            <p class="text-base md:text-lg text-green-50 mb-6 md:mb-8">Cenu i termín odvozu domluvíme během jednoho hovoru.</p>
+            <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
+              <a href="tel:+420731071218" class="bg-[#FFD700] dark:bg-yellow-400 text-gray-900 px-6 md:px-8 py-3 md:py-4 rounded-lg font-bold hover:bg-[#FFA500] transition-colors">Zavolat +420&nbsp;731&nbsp;071&nbsp;218</a>
+              <a href="kontakt.html" class="border-2 border-white text-white px-6 md:px-8 py-3 md:py-4 rounded-lg font-semibold hover:bg-white hover:text-green-800 transition-colors">Nezávazná poptávka</a>
+            </div>
+          </section>
+
       </div>
     </section>
 
@@ -173,9 +290,9 @@
           </div>
           <div>
             <h4 class="text-lg font-semibold text-green-600 dark:text-green-800 mb-1 text-center">Provozní doba</h4>
-            <p class="text-sm text-center">Po-Pá: 8:00 - 18:00</p>
-            <p class="text-sm text-center">So: 9:00 - 14:00</p>
-            <p class="text-sm text-center">Ne: Zavřeno</p>
+            <p class="text-sm text-center">Po–Pá: 8:00–18:00</p>
+            <p class="text-sm text-center">So: 9:00–14:00</p>
+            <p class="text-sm text-center">Ne: zavřeno</p>
           </div>
           <div>
             <h4 class="text-lg font-semibold text-green-600 dark:text-green-800 mb-1 text-center">Dokumenty</h4>
@@ -188,7 +305,7 @@
         </div>
 
         <div class="border-t border-gray-700 pt-4 flex justify-between items-center text-sm">
-          <span>&copy; 2025 Vraky Brno. Všechna práva vyhrazena.</span>
+          <span>&copy; <span data-year>2026</span> Vraky Brno. Všechna práva vyhrazena.</span>
           <span>Design & vývoj: <a href="https://smooth-development.com/" target="_blank" class="hover:underline hover:text-white">Smooth Development</a></span>
         </div>
       </div>

@@ -1,4 +1,4 @@
-// Odeslání kontaktního formuláře přes Web3Forms (regionální weby)
+// Odeslání kontaktního formuláře přes Web3Forms (hlavní i regionální weby)
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('contact-form');
   if (!form) return;
@@ -12,15 +12,19 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
 
     submitBtn.disabled = true;
-    submitBtn.textContent = 'Odesílám...';
+    submitBtn.textContent = 'Odesílám…';
     successMsg.classList.add('hidden');
     errorMsg.classList.add('hidden');
+
+    // E-mail je nepovinný – prázdné pole se vůbec neposílá
+    const data = Object.fromEntries(new FormData(form));
+    if (!data.email) delete data.email;
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+        body: JSON.stringify(data)
       });
       const result = await response.json();
 

@@ -33,7 +33,7 @@ export default defineSite({
     cards: [
       { image: 'odtah', title: 'Odtah autovraku zdarma', text: 'Pro auto přijedeme kamkoli v okrese Vyškov – k domu, do garáže, ke stodole i do autoservisu. Pojízdné být nemusí, naložíme ho sami.' },
       { image: 'vykup', title: 'Výkup za hotové', text: 'Za kompletní osobní nebo malé užitkové auto (kategorie M1 a N1) vyplácíme od 2 000 Kč. Konkrétní částku vám řekneme předem do telefonu.' },
-      { image: 'ekologicka', title: 'Ekologická likvidace', text: 'Vrak předáme do oprávněného zařízení ke sběru autovraků. Likvidace probíhá podle zákona o odpadech a vy za ni nic neplatíte.' },
+      { image: 'ekologicka', title: 'Ekologická likvidace', text: 'Vrak předáme do oprávněného zařízení ke sběru autovraků. Likvidace probíhá podle zákona o výrobcích s ukončenou životností a vy za ni nic neplatíte.' },
       { image: 'zanik', title: 'Zánik vozidla v registru', text: 'Na základě plné moci vyřídíme zánik vozidla (dříve trvalé vyřazení) za vás. Ušetříte si cestu na registr vozidel ve Vyškově.' },
       { image: 'mimo_dobu', title: 'Odvoz i mimo pracovní dobu', text: 'Po dohodě přijedeme i večer, o víkendu nebo ve svátek – ať si kvůli vraku nemusíte brát dovolenou.' },
       { image: 'havarovana', title: 'Výkup havarovaných aut', text: 'Mladší auta (zhruba od roku výroby 2015) po nehodě, s poruchou motoru nebo poškozená vandaly vykupujeme k dalšímu využití. Přepis na nového majitele zajistíme hned.' },

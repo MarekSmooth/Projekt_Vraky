@@ -8,7 +8,8 @@ export function initMap() {
   // Initialize map centered on Brno area with different zoom for mobile
   const isMobile = window.innerWidth < 768;
   const center = isMobile ? [49.2, 16.6] : [49.4, 17.2];
-  const map = L.map('map').setView(center, 8);
+  // zoomSnap 0.25: fitBounds může přiblížit i mezi celé úrovně, aby oblast vyplnila mapu
+  const map = L.map('map', { zoomSnap: 0.25 }).setView(center, 8);
 
   // Add OpenStreetMap tiles
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -92,10 +93,11 @@ export function initMap() {
   loadGeoJSON()
     .then(data => {
       geojsonLayer = L.geoJSON(data, { style, onEachFeature }).addTo(map);
-      if (focus) {
-        const target = geojsonLayer.getLayers().find(l => l.feature.properties.name === focus);
-        if (target) map.fitBounds(target.getBounds(), { padding: [20, 20] });
-      }
+      // Regionální web přiblíží svůj okres, hlavní web celou oblast působnosti (všech pět okresů)
+      const target = focus
+        ? geojsonLayer.getLayers().find(l => l.feature.properties.name === focus)
+        : geojsonLayer;
+      if (target) map.fitBounds(target.getBounds(), { padding: [20, 20] });
     })
     .catch(err => console.error('Error loading GeoJSON:', err));
 }

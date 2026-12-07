@@ -43,6 +43,10 @@ export const APPROVED = [
   { name: 'kontakt-telefon', tabler: 'phone' },
   { name: 'kontakt-email', tabler: 'mail' },
   { name: 'kontakt-adresa', tabler: 'map-pin' },
+  // Stránka O nás (schváleno 2026-12-07)
+  { name: 'varovani', tabler: 'alert-triangle', accent: [0, 2], bg: true },  // callout „U nás nezůstanete bez dokladu“
+  { name: 'spokojenost', tabler: 'thumb-up', bg: true },                    // Tisíce spokojených klientů
+  { name: 'razitko', tabler: 'rubber-stamp', bg: true },                    // Zánik vozidla vyřídíme zdarma
 ]
 
 // ---- Kandidáti právě posuzované ikony (null = nic se neposuzuje) -------------

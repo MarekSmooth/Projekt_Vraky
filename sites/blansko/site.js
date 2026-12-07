@@ -22,7 +22,7 @@ export default defineSite({
     imageAlt: 'Odtah autovraků v okrese Blansko',
     paragraphs: [
       'Blanensko je kraj kopců, lesů a úzkých silnic – a právě tady často zůstávají stát auta, která už dosloužila. Vrak v garáži u chalupy, za stodolou nebo na kraji pozemku se svépomocí odváží těžko. Přijedeme s vlastním odtahovým vozem a auto naložíme, i když už nenastartuje.',
-      'Velká část okresu leží v Chráněné krajinné oblasti Moravský kras. Odstavené auto, ze kterého unikají oleje a další kapaliny, tu škodí o to víc. Proto každý vrak předáváme do oprávněného zařízení, kde se nebezpečné látky bezpečně odstraní a materiály se dál recyklují.',
+      'Na jihu okresu leží Chráněná krajinná oblast Moravský kras. Odstavené auto, ze kterého unikají oleje a další kapaliny, tu škodí o to víc. Proto každý vrak předáváme do oprávněného zařízení, kde se nebezpečné látky bezpečně odstraní a materiály se dál recyklují.',
       'Za kompletní auto vám zaplatíme, odtah je v celém okrese Blansko zdarma a doklad o převzetí dostanete hned při naložení.',
     ],
   },
