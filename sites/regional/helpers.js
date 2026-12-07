@@ -25,6 +25,7 @@ export const SERVICE_IMAGES = {
   mimo_dobu:  { file: '05_mimo_dobu',        alt: 'Odtahový vůz s autovrakem večer před rodinným domem' },
   kompletni:  { file: '06_kompletni_servis', alt: 'Odtahový vůz s autovrakem, protokol s fajfkou a symbol recyklace' },
   havarovana: { file: '07_havarovana',       alt: 'Havarované SUV s poškozenou přídí a odtahový vůz' },
+  osobni_dodavky: { file: '09_osobni_dodavky', alt: 'Starší osobní auto a dodávka vedle sebe na štěrkové ploše' },
 }
 
 const card = ({ icon, title, text }) => `

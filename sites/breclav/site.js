@@ -32,7 +32,7 @@ export default defineSite({
     lead: 'Stačí jeden telefonát – o naložení, papíry i odhlášení auta se postaráme my.',
     cards: [
       { image: 'odtah', title: 'Bezplatný odtah', text: 'Pro auto si přijedeme do Břeclavi, Hustopečí, Mikulova i do každé obce v okrese. Odtah nic nestojí a vůz nemusí být pojízdný.' },
-      { icon: 'svg/odtahovka.svg', title: 'Osobní auta i dodávky', text: 'Vykupujeme osobní auta i malé užitkové vozy a dodávky do 3,5 t (kategorie M1 a N1). U jiných typů vozidel se domluvíme individuálně.' },
+      { image: 'osobni_dodavky', title: 'Osobní auta i dodávky', text: 'Vykupujeme osobní auta i malé užitkové vozy a dodávky do 3,5 t (kategorie M1 a N1). U jiných typů vozidel se domluvíme individuálně.' },
       { image: 'vykup', title: 'Výplata na místě', text: 'Za kompletní vůz vyplácíme od 2 500 Kč – v hotovosti při naložení, nebo převodem na účet.' },
       { image: 'ekologicka', title: 'Ekologická likvidace', text: 'Autovrak skončí v oprávněném zařízení, kde se z něj odborně odstraní nebezpečné látky a materiály se dál využijí. Nic neskončí v přírodě.' },
       { image: 'zanik', title: 'Zánik vozidla za vás', text: 'Na základě plné moci vyřídíme zánik vozidla v registru. Na úřad v Břeclavi, Hustopečích ani Mikulově chodit nemusíte.' },
