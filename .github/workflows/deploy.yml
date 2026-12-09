@@ -2,10 +2,9 @@
 # (ostré weby se nahrávají přes FTP z dist/ a dist-sites/)
 name: Deploy preview to GitHub Pages
 
+# Ostré weby běží na Forpsi od 2026-12-09, náhled je vypnutý.
+# Pro dočasný náhled: Settings → Pages → Source „GitHub Actions“ a pak Actions → Run workflow.
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
