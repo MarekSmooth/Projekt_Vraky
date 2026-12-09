@@ -24,9 +24,10 @@ DirectoryIndex index.html
   RewriteRule ^ https://vraky-brno.cz%{REQUEST_URI} [R=301,L,NE]
 
   # Staré adresy -> nové stránky (trvalé přesměrování kvůli SEO)
-  RewriteRule ^kontakty\.html$        /kontakt.html [R=301,L]
-  RewriteRule ^o-nas\.html$           /onas.html    [R=301,L]
-  RewriteRule ^vykup-autovraku\.html$ /sluzby.html  [R=301,L]
+  # (absolutní https cíl – Forpsi ukončuje HTTPS na proxy a relativní cíl by Apache poslal na http://)
+  RewriteRule ^kontakty\.html$        https://vraky-brno.cz/kontakt.html [R=301,L]
+  RewriteRule ^o-nas\.html$           https://vraky-brno.cz/onas.html    [R=301,L]
+  RewriteRule ^vykup-autovraku\.html$ https://vraky-brno.cz/sluzby.html  [R=301,L]
 
   # Blokace skrytých souborů (.git, .env, ...)
   RewriteRule (^|/)\. - [F,L]

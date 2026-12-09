@@ -202,7 +202,8 @@ export function defineSite(s) {
     }, null, 2).replace(/</g, '\\u003c'),
 
     legacyRedirects: (s.legacyRedirects ?? [])
-      .map(([from, to]) => `  RewriteRule ^${from}$ ${to} [R=301,L,NE]`)
+      // Cíl vždy jako absolutní https adresa – Forpsi ukončuje HTTPS na proxy a relativní cíl by Apache poslal na http://
+      .map(([from, to]) => `  RewriteRule ^${from}$ https://${domain}${to} [R=301,L,NE]`)
       .join('\n') || '  # (žádné)',
   }
 }
